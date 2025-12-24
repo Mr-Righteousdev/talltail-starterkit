@@ -15,6 +15,10 @@ class RolesAndPermissionsSeeder extends Seeder
         //
         $superAdminRole = \Spatie\Permission\Models\Role::create(['name' => 'super-admin']);
         $adminRole = \Spatie\Permission\Models\Role::create(['name' => 'admin']);
-        $tipsterRole = \Spatie\Permission\Models\Role::create(['name' => 'tipster']);
+
+        $superAdmin = \App\Models\User::factory()->create([
+            'name' => 'Super Admin',
+            'email' => 'super@gmail.com',
+        ]);
     }
 }
